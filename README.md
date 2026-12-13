@@ -6,6 +6,13 @@ Included is a playable **FPS template** whose enemy squad (patrol, hear, see, ta
 
 ![The arena's walk map from above: blue = where a soldier can walk, pink = a route round the cover](docs/images/arena_walkmap.jpg)
 
+## Download
+
+- **[recast-nav-gamestudio-1.0.zip](https://github.com/nitroengine/recast-nav-gamestudio/releases/latest/download/recast-nav-gamestudio-1.0.zip)**: everything to play: the DLL, the FPS template and the Office level. Unpack it and open `fps_template/fpst_demo.c` or `fps_template/fpst_office.c` in SED.
+- **[nitro_nav-1.0.zip](https://github.com/nitroengine/recast-nav-gamestudio/releases/latest/download/nitro_nav-1.0.zip)**: just `nitro_nav.dll` and `nitro_nav.h`, for your own project.
+
+All versions are on the [Releases page](https://github.com/nitroengine/recast-nav-gamestudio/releases).
+
 ## Why a navmesh instead of a grid
 
 Most pathfinding scripts for GameStudio lay a grid of cells or waypoints over the level and search through it. That works, but:
