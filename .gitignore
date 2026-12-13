@@ -1,0 +1,5 @@
+acklog.txt
+*.jpg
+!docs/images/*.jpg
+build/
+build-*/
